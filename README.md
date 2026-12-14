@@ -6,15 +6,23 @@
 
 这是一款单人 WebGL 骑行小游戏。沿着霓虹高架骑完约 1.1 公里，穿过 9 个金色光圈，在 100 秒内到达终点。想拿 S，就要集齐全部核心，58 秒内送达。
 
-## 同样按住 W，怎么我得送外卖？
+## 我让 DeepSeek 改个画风，它给我找了份夜班
 
 [![Astra 花田和 DeepSeek 夜骑画面对照](video/cover.jpg)](https://wuweire.github.io/neon-wind-ride/video/astra-vs-deepseek.mp4)
 
-**[播放 42.5 秒对比片](https://wuweire.github.io/neon-wind-ride/video/astra-vs-deepseek.mp4)** · [下载 MP4](https://raw.githubusercontent.com/WuweiRE/neon-wind-ride/main/video/astra-vs-deepseek.mp4) · 1920 × 1080 / 30 fps
+**[播放 85 秒对比片](https://wuweire.github.io/neon-wind-ride/video/astra-vs-deepseek.mp4)** · [下载 MP4](https://raw.githubusercontent.com/WuweiRE/neon-wind-ride/main/video/astra-vs-deepseek.mp4) · 1920 × 1080 / 30 fps
 
 - **A** 来自 eddieliugd 公开的 [Sunwind 网页试玩](https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/)。Astra 署名依据[原作者介绍](https://www.bilibili.com/video/BV1crCfzaERV/)。片中节选重新录制的试玩画面用于比较与评论，仓库游戏没有使用 A 的代码和素材。
-- **B** 是本仓库的《霓虹追风》。07.5–12.5 秒展示早期 Blender 动画，随后是两次调试截图对照。17.5 秒起，画面按两次试玩第一次按下 W 的时间对齐，表速取自各自游戏。3.7 秒后分别为 35 和 113 km/h，差异来自游戏参数。两作题目和制作流程不同，速度无法衡量模型能力。
-- **实录与剪辑**　浏览器键盘输入由脚本控制。画面从游戏画布录制，按键、仪表和收集数按记录重绘，配乐与拟音为后期添加。最后一段冲线加速至 1.5 倍，结算截图是游戏原始读数。36.99 秒，9/9，S 级，8174 分。
+- **B** 是本仓库的《霓虹追风》。最初的要求是「你好，能否参考这个视频的思路，用blender制作一个赛博朋克版本的。主角改为骑电瓶车」。DeepSeek V4.1 Flash 在 Max 思考档把骑行者改成夜班外卖员，湖泊改成冷却液湖。补充能实际操作的需求后，High 档用 Three.js 重写了可玩版。
+- **怎么录的**　浏览器键盘输入由脚本控制。按键和表速按实录数据重绘。两次按下 W 的 3.7 秒后，游戏分别显示 35 和 113 km/h，差异来自各自的速度设定。两作题目和制作流程不同，适合比较改编效果，不能拿车速衡量模型能力。
+
+| 时间 | 片段 |
+| --- | --- |
+| 00:00 | Astra 花田与赛博夜骑，原始需求和 DeepSeek 的理解 |
+| 00:17.5 | DeepSeek 自剪 Blender 动画，连续 20 秒，保留原配乐 |
+| 00:37.5 | 补充可玩要求，动画与 WebGL 同机位对照，修复路面过曝 |
+| 00:50 | 对齐 W 键，实录加速、刹车、切视角、收集和冲线。最后冲刺为 1.5 倍速 |
+| 01:12.5 | 游戏结算与对比点评。36.99 秒，9/9，S 级，8174 分 |
 
 ## 先上车
 
