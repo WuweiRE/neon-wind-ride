@@ -1,0 +1,20 @@
+{
+  "name": "neon-chase-game",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "《霓虹追风》原创 WebGL 实时三维骑行游戏",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node tests/sim.test.mjs && node tests/flower-construction.test.mjs",
+    "smoke": "node scripts/scene-smoke.mjs",
+    "validate": "node scripts/validate.mjs",
+    "check": "npm run build && node tests/sim.test.mjs && node tests/flower-construction.test.mjs && node scripts/scene-smoke.mjs && node scripts/validate.mjs"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}
